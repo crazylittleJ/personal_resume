@@ -1,28 +1,22 @@
-# EJ Huang Resume — GitHub Pages
+# EJ Huang | 雙語履歷
 
-此版本已加入 Primax Electronics Ltd.，2025.03 - Present 的經歷。保留原履歷內容，僅修正少數拼字、大小寫及排版。
+| 語言 | 網頁 | PDF |
+| --- | --- | --- |
+| English | [Resume](https://crazylittlej.github.io/personal_resume/) | [English PDF](https://crazylittlej.github.io/personal_resume/EJ_Huang_Resume.pdf) |
+| 繁體中文 | [履歷](https://crazylittlej.github.io/personal_resume/zh-TW.html) | [中文版 PDF](https://crazylittlej.github.io/personal_resume/EJ_Huang_Resume_zh-TW.pdf) |
 
-## 本機查看
+直接開啟 `index.html` 或 `zh-TW.html` 即可瀏覽。頁首可切換語言，兩頁都提供兩份 PDF。啟用 JavaScript 時，切換語言會保留目前閱讀的章節或工作經歷。
 
-將整個資料夾解壓縮後，用瀏覽器開啟 `index.html`。不需要 Node.js、npm 或 build 步驟。
+## 更新履歷
 
-## 放到 GitHub Pages
+1. 同步編輯 `resume.json`（英文）和 `resume.zh-TW.json`（繁體中文）。姓名、電子郵件及電話由英文檔共用。章節標題、頁尾的履歷更新月份與版型在 `build.py`，畫面及列印樣式在 `styles.css`。
+2. 執行 `python3 build.py` 檢查雙語資料筆數和外部連結，並重新產生兩個靜態 HTML 檔案。另請逐段核對譯文、日期與數字。
+3. 用瀏覽器分別開啟兩個頁面，選 A4、關閉瀏覽器頁首與頁尾，另存 PDF 至表列檔名。也可以使用下方指令一次產生兩頁 HTML 及兩份 PDF。請先安裝繁體中文字型，例如 Noto Sans CJK TC。
+4. 檢查兩份 PDF 的字型、連結和分頁。工作經歷增刪或長度變動時，請一併確認 `styles.css` 中的 `break-before` 設定。不同瀏覽器與字型可能影響分頁。
+5. 將資料、HTML 與 PDF 一起提交至 `main`。GitHub Pages 從儲存庫根目錄發佈靜態檔案。
 
-1. 建立或選擇 GitHub repository。
-2. 將本資料夾中的檔案上傳到 repository 根目錄；`index.html` 必須位於根目錄，不要多包一層資料夾。
-3. 開啟 repository 的 **Settings → Pages**。
-4. 在 **Build and deployment → Source** 選擇 **Deploy from a branch**。
-5. Branch 選 **main**，資料夾選 **/(root)**，按 **Save**。
-6. 部署完成後，使用 Pages 設定頁顯示的網址。一般 project repository 會是 `https://USERNAME.github.io/REPOSITORY/`。
-
-官方說明：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-## 檔案
-
-- `index.html`：完整英文履歷；可直接修改文字。
-- `styles.css`：桌面、手機與列印樣式。
-- `EJ_Huang_Resume.pdf`：下載按鈕使用的履歷 PDF。
-- `.nojekyll`：停用 Jekyll 處理。
-- `resume.json`：本次內容的結構化副本，供未來編輯參考；修改它不會自動更新 HTML 或 PDF。
-
-這是可部署的網站檔案包，尚未發佈到 GitHub Pages。聯絡資訊與原履歷一致。若不希望公開手機號碼，請先同步調整 HTML 和 PDF。
+```sh
+python3 -m pip install playwright
+python3 -m playwright install chromium
+python3 build.py --pdf
+```

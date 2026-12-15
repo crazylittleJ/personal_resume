@@ -1,0 +1,175 @@
+{
+  "title": "嵌入式系統軟體工程師",
+  "location": "台灣新竹縣竹北市",
+  "education": [
+    [
+      "國立臺北教育大學",
+      "2004 年 9 月 – 2009 年 6 月",
+      [
+        "理學學士",
+        "數學暨資訊教育學系"
+      ]
+    ],
+    [
+      "國立臺北大學",
+      "2012 年 9 月 – 2015 年 10 月",
+      [
+        "工學碩士（多媒體組），於 IMSLAB 以電腦視覺為主要研究方向",
+        "http://imslab.csie.ntpu.edu.tw/",
+        "論文題目：運用複合輪廓特徵進行即時行人偵測（CVGIP 2015）"
+      ]
+    ]
+  ],
+  "skills": [
+    [
+      "程式語言",
+      [
+        "C 程式設計",
+        "Android Native Framework 的 C++ 程式設計",
+        "使用 C# 與 .NET Framework 開發 Windows 應用程式",
+        "Python 程式設計（AI 應用與測試工具）",
+        "自動化測試服務（Jenkins）"
+      ]
+    ],
+    [
+      "系統整合",
+      [
+        "RTOS 系統整合",
+        "ROS 系統整合",
+        "多媒體應用",
+        "Linux 系統的 BSP 整合",
+        "Linux 系統的 CAS 整合",
+        "Linux 系統的 DRM 整合",
+        "RDK 平台的 GStreamer 開放式多媒體框架",
+        "AI NPU 應用整合"
+      ]
+    ],
+    [
+      "自動化測試工具",
+      [
+        "GIT、Gerrit、CI/CD、Docker",
+        "Jenkins",
+        "RDK 平台的 TDK 自動化測試伺服器",
+        "Android XTest"
+      ]
+    ]
+  ],
+  "jobs": [
+    {
+      "company": "致伸科技（Primax Electronics Ltd.）",
+      "dates": "2025 年 3 月至今",
+      "paragraphs": [
+        "職稱：主管",
+        "工作內容：負責物聯網門鈴與網路攝影機的 RTOS 微控制器（MCU）系統整合。",
+        "成果：推動至少兩款面向北美市場的 OEM 產品進入量產，並取得概念驗證（PoC）核准。",
+        "主要技能：C/C++、Python、Waf 建置系統、RTOS、軟體架構、SPI、I2C、UART、系統效能最佳化與維護。",
+        "1. 負責物聯網門鈴與網路攝影機的 RTOS MCU 韌體初始啟動與系統整合。",
+        "2. 依客戶需求開發韌體，並完成硬體抽象層（HAL）驅動程式的初始啟動。",
+        "3. 整合 BLE、Wi-Fi，並透過 I2C、SPI 與 PWM 整合周邊裝置，包括 PIR 感測器、LED、影像感測器、紅外線截止濾光片（IR-cut）、揚聲器、環境光感測器（ALS）及按鍵面板（開發 8051 系列 MCU 韌體）。",
+        "4. 整合 MCU 無線韌體更新（OTA）與安全開機（Secure Boot）功能。"
+      ]
+    },
+    {
+      "company": "啟碁科技（Wistron NeWeb Corporation，WNC）",
+      "dates": "2023 年 10 月 – 2024 年 12 月",
+      "paragraphs": [
+        "職稱：技術主管",
+        "工作內容：擔任先進駕駛輔助系統（ADAS）BSP 整合軟體工程師，負責平台與 ADAS 應用的初始啟動、ROS2 應用開發及車用感測器整合。",
+        "成果：以 Linux 為基礎的車用高效能運算平台（HPC）獲得 2024 年新竹科學園區創新產品獎。",
+        "主要技能：C/C++、Python、Yocto 建置、ROS2 移植、軟體架構、OpenCV 移植、AI NPU 應用移植、SPI、I2C、MIPI-CSI、CAN bus、UART、雷達 DBC 檔案解析、系統效能維護。",
+        "1. 平台啟動：為使用 Yocto 建置的嵌入式 Linux 系統設計 BSP 核心軟體架構。將 Ubuntu 20.04 與 ROS2 Humble 移植至嵌入式平台，透過 I2C、UART、SPI、CAN bus 與 ROS2 DDS（基於 TCP/IP）整合車用感測器及介面，包括 IMU、CSI 攝影機、雷達與 CAN bus。",
+        "2. AI 加速整合：在嵌入式系統上部署並最佳化 ADAS 的 AI 應用，利用 AI 硬體模組提升效能。應用涵蓋車道偏離警示、車輛／自行車騎士／行人偵測，以及前方碰撞警示。",
+        "3. ROS2 應用開發：開發 ROS2 應用程式，解析從嵌入式平台傳送至電腦的周邊感測器資料。"
+      ]
+    },
+    {
+      "company": "工業技術研究院（ITRI）",
+      "dates": "2022 年 1 月 – 2023 年 10 月",
+      "paragraphs": [
+        "職稱：副研究員",
+        "工作內容：擔任自主移動機器人控制系統（ACS）設計與軟體開發工程師。",
+        "成果：於 San Sing Fastech Crop. 的工業 4.0 專案中部署 ACS。",
+        "主要技能：C/C++、Python、PostgreSQL、ROS2、TCP/IP Socket 程式設計、Gazebo、Docker（伺服器端）、任務管理演算法設計。",
+        "1. ACS 演算法研發：設計並實作自主移動機器人（AMR）的任務管理演算法、充電策略與導航策略。",
+        "2. ROS 導航與管理軟體開發：使用機器人作業系統（ROS）開發機器人導航與管理軟體。",
+        "3. ROS 系統整合：整合以 ROS 為基礎的系統，確保各元件能互通並順暢通訊。",
+        "4. MQTT 與 ROS DDS 通訊：開發採用 MQTT 與 ROS DDS 的應用程式，實現基於 TCP/IP 和 UDP 的通訊。"
+      ]
+    },
+    {
+      "company": "聯發科技（MediaTek）",
+      "dates": "2018 年 12 月 – 2021 年 8 月",
+      "paragraphs": [
+        "職稱：資深軟體工程師",
+        "工作內容：於機上盒部門開發 DRM 驅動程式，並實作 CAS 認證 API。",
+        "成果：聯發科技晶片於 2019 年取得 Verimatrix CAS 認證。",
+        "主要技能：C/C++、DRM（Keymaster、Gatekeeper、PlayReady 4.0）、OP-TEE 可信任應用程式開發、Android X Test、Android IPC 程式設計、CAS（Verimatrix）機上盒 ECM 與 EMM 影音串流 SDK 開發與測試、Jenkins 服務、Coverity 程式碼掃描、Black Duck Hub 掃描。",
+        "1. DRM（Keymaster 4 與 Gatekeeper）：升級並維護 Keymaster 4 與 Gatekeeper 的安全性修補程式，整合 HIDL 驅動程式與 OP-TEE 可信任應用程式（TA），並支援 PIC。",
+        "2. DRM（PlayReady 4.0）：開發並升級 PlayReady 4.0 驅動程式與 OP-TEE 可信任應用程式。",
+        "3. CAS 系統認證：主導條件式存取系統（CAS）的晶片認證專案。",
+        "4. 中介軟體整合：透過 Linux IPC 與 Android Binder IPC，將專有機上盒中介軟體 SDK 與 CAS API 整合。",
+        "5. Android 平台的 CAS 整合：在 Android P 平台整合 Verimatrix 等 CAS 系統。",
+        "6. CAS 自動化測試服務：部署 Verimatrix、Irdeto 與 Nagra 等 CAS 系統的自動化測試服務。"
+      ]
+    },
+    {
+      "company": "晨星半導體（MStar Semiconductor，併入聯發科技）",
+      "dates": "2017 年 2 月 – 2018 年 12 月",
+      "paragraphs": [
+        "職稱：資深軟體工程師",
+        "工作內容：於機上盒（STB）平台團隊負責 RDK 平台初始啟動、多媒體軟體框架與 CAS API 整合。",
+        "主要技能：C/C++、RDK 平台啟動、機上盒 ECM 與 EMM API 開發、GStreamer 移植與除錯、RDK 平台 TDK 測試。",
+        "1. RDK 平台移植：以晨星的 Linux 核心與硬體驅動程式為基礎，移植 RDK 平台並進行除錯。",
+        "2. RDK 平台多媒體框架：為 RDK 平台移植 GStreamer 多媒體框架並進行除錯，確保整合順暢並最佳化效能。",
+        "3. RDK 平台 TDK 測試：使用 RDK 測試開發套件（TDK）設計並執行測試計畫，架設及管理 TDK 測試伺服器以提升驗證效率。",
+        "4. 中介軟體 SDK 開發與維護：為機上盒 ECM 與 EMM 協定開發及維護晨星專有的中介軟體 SDK API，串接 BSP 內的核心驅動程式與應用層。"
+      ]
+    },
+    {
+      "company": "技嘉科技（GIGABYTE）",
+      "dates": "2015 年 10 月 – 2016 年 12 月",
+      "paragraphs": [
+        "職稱：軟體工程師",
+        "工作內容：開發 TI-RTOS MCU 韌體、Android 應用程式與測試工具。",
+        "成果：PIXER 電子紙相框。",
+        "主要技能：C/C++、Java、C#、TI-RTOS MCU 程式設計、Android 4.4 應用開發、SPI 通訊協定實作、OTA 韌體更新程式開發、TCP/IP Socket 程式設計、Git 原始碼版本控制（gitolite）。",
+        "1. PIXER 專案：使用 TI-RTOS 為 PIXER 電子紙物聯網相框開發 BSP 軟體。",
+        "2. iOS Wi-Fi 通訊應用程式：為 iOS 設計並開發透過 Wi-Fi 使用 TCP/IP Socket 與物聯網相框通訊的應用程式。",
+        "3. Android Wi-Fi 通訊應用程式：開發透過 Wi-Fi 使用 TCP/IP Socket 的 Android 應用程式，連接用作廣告看板的大型電子紙相框。",
+        "4. 量產工具：開發工具程式，協助工廠作業人員驗證 PCB 的 IEEE 802.11 認證測試案例，確保量產品質並符合規範。"
+      ]
+    },
+    {
+      "company": "產學合作研究計畫：在嵌入式系統上以電腦視覺進行二維條碼解碼",
+      "dates": "2013 – 2014",
+      "paragraphs": [
+        "職稱：不適用",
+        "工作內容：Data Matrix 解碼演算法。",
+        "主要技能：C、二維條碼解碼演算法、錯誤更正碼（ECC）演算法。",
+        "1. Data Matrix 解碼演算法：在嵌入式條碼掃描器上發布 Data Matrix 解碼演算法函式庫。",
+        "2. ECC 演算法：將 Reed-Solomon 錯誤更正碼整合至 Data Matrix 演算法。"
+      ]
+    },
+    {
+      "company": "Grandsys",
+      "dates": "2010 年 10 月 – 2011 年 10 月",
+      "paragraphs": [
+        "職稱：軟體與演算法工程師",
+        "工作內容：設計與維護企業資源規劃（ERP）演算法。",
+        "主要技能：C#、WPF、.NET Framework、Microsoft SQL。",
+        "Grandsys 為電話客服中心提供耳機、錄音設備與管理系統。",
+        "1. ERP 人力資源規劃演算法：開發客服人員資源管理系統，並為中華電信客製化演算法。",
+        "2. 應用軟體開發：使用 .NET Framework 開發 Windows 用戶端應用程式。"
+      ]
+    }
+  ],
+  "achievements": [
+    "運用複合輪廓特徵進行即時行人偵測（CVGIP 2015）",
+    "ISO 26262 功能安全工程師認證訓練課程\n功能安全管理\nISO 26262 在系統層級與硬體層級的實作\nISO 26262 在軟體層級的實作",
+    "2024 年新竹科學園區創新產品獎\nhttps://www.wnc.com.tw/en/news/675bed2533373/detail\nhttps://shorturl.at/iHwYM",
+    "於 San Sing Fastech Crop. 的工業 4.0 專案中部署 ACS。",
+    "聯發科技晶片於 2019 年取得 Verimatrix CAS 認證。",
+    "PIXER 電子紙相框。",
+    "2016 年 Akatsuki 遊戲黑客松第一名\n腹肌獵人 Abdominal muscle Hunter\n在 30 小時的遊戲開發黑客松中，我們使用 Unity 開發了一款手機體感遊戲。玩家透過仰臥起坐射箭，對抗高熱量怪物。"
+  ]
+}
