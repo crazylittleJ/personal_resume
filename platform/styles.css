@@ -1,0 +1,87 @@
+:root {
+  --ink: #162e45;
+  --accent: #006866;
+  --muted: #445969;
+  --rule: #b2c8ca;
+  font: 10.5pt/1.32 "Liberation Sans", Arial, "Noto Sans CJK TC", "PingFang TC", sans-serif;
+  color: #233746;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+* {box-sizing: border-box}
+body, h1, h2, h3, p, ul, dl, dd {margin: 0}
+body {background: #e6edef}
+a {color: var(--accent); text-decoration: none}
+a:hover {text-decoration: underline}
+nav {margin: 1rem auto; display: flex; gap: 2rem; justify-content: flex-end; max-width: 210mm}
+.sheet {
+  position: relative; background: white; margin: 0 auto 6mm; width: 210mm;
+  min-height: 296.5mm; padding: 13mm 16mm 18mm;
+}
+header, .row, footer, .running {display: flex; justify-content: space-between; align-items: baseline; gap: 8pt}
+header {align-items: center; padding-bottom: 10pt; border-bottom: 2pt solid var(--accent)}
+h1 {font-size: 29pt; line-height: 1.12; letter-spacing: -.8pt; color: var(--ink)}
+.title {font-weight: 700; color: var(--accent); font-size: 14pt; margin-top: 3pt}
+address {font: inherit; font-size: 9.7pt; line-height: 1.48; text-align: right; color: var(--muted)}
+address > * {display: block}
+.summary {margin-top: 10pt; font-size: 11pt; line-height: 1.39}
+h2 {
+  display: flex; align-items: center; gap: 10pt; margin: 14pt 0 7pt;
+  font-size: 10.5pt; letter-spacing: 1.2pt; text-transform: uppercase; color: var(--accent);
+}
+h2::after {content: ""; flex: 1; height: .65pt; background: var(--rule)}
+dl {display: grid; grid-template-columns: 100pt 1fr; row-gap: 3pt; font-size: 10pt}
+dt, h3, strong {font-weight: 700; color: var(--ink)}
+h3 {font-size: 12.2pt; line-height: 1.24}
+.row > span {font-size: 9.9pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums}
+.role {color: var(--muted); font-size: 10.3pt; font-weight: 700; margin: 1pt 0 4pt}
+ul {padding-left: 13pt}
+li {padding-left: 1pt; margin-top: 3pt}
+li::marker {color: var(--accent)}
+article + article {margin-top: 12pt}
+.running {border-bottom: 1.6pt solid var(--accent); padding-bottom: 6pt; color: var(--accent)}
+.running strong {font-size: 15pt}
+.early article + article, .school + .school {margin-top: 7pt}
+.early h3, .school h3 {font-size: 11pt}
+.early .role {margin-bottom: 0}
+.early ul {padding: 0; list-style: none}
+.early li {padding: 0; margin-top: 1pt}
+.school p, .training {font-size: 10pt}
+.paper {color: var(--muted)}
+.training {margin-top: 7pt}
+footer {
+  position: absolute; bottom: 8mm; left: 16mm; right: 16mm; padding-top: 5pt;
+  border-top: .65pt solid var(--rule); font-size: 9pt; color: var(--muted); letter-spacing: .5pt;
+}
+:lang(zh-TW):root {line-height: 1.48; font-size: 10.5pt}
+:lang(zh-TW) .title {letter-spacing: 1pt}
+:lang(zh-TW) .summary {line-height: 1.55}
+:lang(zh-TW) dl {grid-template-columns: 80pt 1fr}
+:lang(zh-TW) h2 {font-size: 11pt}
+@page {size: A4; margin: 0}
+@media print {
+  body {background: white}
+  nav {display: none}
+  .sheet {margin: 0; height: 296.5mm}
+  .second {break-before: page}
+}
+@media screen and (max-width: 820px) {
+  nav {margin: 1rem}
+  .sheet {width: 100%; min-height: 0; padding: 1.5rem}
+  header, .row, .running {display: block}
+  address {margin-top: .6rem; text-align: left}
+  dl, :lang(zh-TW) dl {display: block}
+  dt {margin-top: .5rem}
+  .running strong {display: block}
+  footer {position: static; margin-top: 2rem}
+}
+.first article + article {margin-top: 15pt}
+.first li {margin-top: 4pt}
+.first .summary {margin-top: 12pt}
+.first h2 {margin: 16pt 0 9pt}
+:root:lang(en) {line-height: 1.4}
+:root:lang(en) .first {font-size: 10.9pt}
+:root:lang(en) .second {line-height: 1.36}
+:root:lang(zh-TW) .first {font-size: 10.8pt}
+:root:lang(zh-TW) .second li {margin-top: 4pt}
+:root:lang(zh-TW) .second article + article {margin-top: 14pt}

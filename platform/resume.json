@@ -1,0 +1,144 @@
+{
+  "name": "EJ Huang",
+  "email": "me97.littlej@gmail.com",
+  "mobile": "+886-972-005-978",
+  "location": "Zhubei City, Hsinchu County, Taiwan",
+  "title": "Senior Embedded Platform Firmware Engineer",
+  "summary": "Embedded engineer with 10+ years of experience in MCU firmware and Linux board support packages (BSPs). Took IoT products from RTOS bring-up to mass production, designed a Yocto-based automotive BSP and developed set-top box SDKs and OP-TEE Trusted Applications.",
+  "skills": [
+    [
+      "MCU firmware",
+      "C/C++, RTOS, TI-RTOS, HAL drivers, I2C, SPI, UART, PWM, BLE, Wi-Fi"
+    ],
+    [
+      "Embedded Linux",
+      "Yocto, BSP bring-up, RDK, Android HIDL and Binder, ROS 2, CAN, MIPI CSI"
+    ],
+    [
+      "Platform security",
+      "Secure Boot, OTA updates, OP-TEE, Keymaster, Gatekeeper, PlayReady"
+    ],
+    [
+      "Build and test",
+      "Python, Waf, Git, Gerrit, Jenkins, Docker, Coverity, RDK TDK"
+    ]
+  ],
+  "award": "2024 Hsinchu Science Park Innovation Product Award",
+  "training": "ISO 26262 functional safety training covered management, systems, hardware and software.",
+  "education": [
+    [
+      "National Taipei University",
+      "M.Eng., Multimedia · Computer vision, IMSLAB",
+      "Sep 2012 – Oct 2015"
+    ],
+    [
+      "National Taipei University of Education",
+      "B.S., Mathematics and Information Education",
+      "Sep 2004 – Jun 2009"
+    ]
+  ],
+  "paper": "Real-Time Pedestrian Detection Using Compound Contour-Based Features (CVGIP 2015)",
+  "jobs": [
+    {
+      "id": "primax",
+      "company": "Primax Electronics Ltd.",
+      "role": "Supervisor",
+      "dates": "Mar 2025 – Present",
+      "focus": "RTOS firmware for IoT doorbells and IP cameras",
+      "bullets": [
+        "Moved at least two OEM products into mass production for North America and secured proof of concept (PoC) approval.",
+        "Brought up MCU firmware and hardware abstraction layer (HAL) drivers under an RTOS. Customized firmware for OEM customers.",
+        "Integrated BLE and Wi-Fi. Connected PIR and image sensors, LEDs and IR-cut filters using I2C, SPI and PWM. Developed firmware for 8051-based keypads.",
+        "Integrated over-the-air (OTA) firmware updates and Secure Boot on the MCU."
+      ]
+    },
+    {
+      "id": "wnc",
+      "company": "Wistron NeWeb Corporation (WNC)",
+      "role": "Technical Supervisor",
+      "dates": "Oct 2023 – Dec 2024",
+      "focus": "Automotive Linux BSP and ADAS",
+      "bullets": [
+        "Designed the core BSP architecture for an embedded Linux platform built with Yocto. Ported Ubuntu 20.04 and ROS 2 Humble to the target hardware.",
+        "Integrated IMUs, MIPI CSI cameras, radar and CAN interfaces. Parsed radar DBC files and wrote ROS 2 software to interpret sensor data on a PC.",
+        "Deployed and optimized ADAS applications on an AI accelerator for lane departure warnings, vehicle and pedestrian detection, and forward collision warnings.",
+        "The automotive high-performance computing platform won the {award}."
+      ]
+    },
+    {
+      "id": "itri",
+      "company": "Industrial Technology Research Institute (ITRI)",
+      "role": "Associate Researcher",
+      "dates": "Jan 2022 – Oct 2023",
+      "focus": "Autonomous mobile robots",
+      "bullets": [
+        "Designed task scheduling, charging and navigation algorithms for autonomous mobile robots. Deployed the control system at San Sing Fastech for an Industry 4.0 project.",
+        "Integrated ROS navigation and robot management software. Implemented MQTT and ROS DDS communication over TCP/IP and UDP."
+      ]
+    },
+    {
+      "id": "mediatek",
+      "company": "MediaTek",
+      "role": "Senior Software Engineer",
+      "dates": "Dec 2018 – Aug 2021",
+      "focus": "Set-top box security drivers and SDKs",
+      "bullets": [
+        "Led conditional access system (CAS) certification projects. A MediaTek chip earned Verimatrix CAS certification in 2019.",
+        "Integrated Android HIDL drivers with OP-TEE Trusted Applications (TAs) for Keymaster 4 and Gatekeeper. Maintained security patches for both services.",
+        "Developed and upgraded PlayReady 4.0 drivers and OP-TEE TAs for digital rights management.",
+        "Connected the set-top box middleware SDK to CAS APIs through Linux IPC and Android Binder. Integrated Verimatrix on Android P.",
+        "Deployed automated CAS tests for Verimatrix, Irdeto and Nagra."
+      ]
+    },
+    {
+      "id": "mstar",
+      "company": "MStar Semiconductor (merged into MediaTek)",
+      "role": "Senior Software Engineer",
+      "dates": "Feb 2017 – Dec 2018",
+      "focus": "Linux BSP and middleware SDK",
+      "bullets": [
+        "Developed and maintained ECM and EMM APIs for the set-top box middleware SDK, linking Linux kernel drivers in the BSP to user applications.",
+        "Ported and debugged RDK and GStreamer on MStar’s Linux kernel and hardware drivers. Set up the RDK TDK test server and ran platform validation tests."
+      ]
+    },
+    {
+      "id": "gigabyte",
+      "company": "GIGABYTE",
+      "role": "Software Engineer",
+      "dates": "Oct 2015 – Dec 2016",
+      "focus": "TI-RTOS firmware and production testing",
+      "bullets": [
+        "Developed the TI-RTOS BSP for the PIXER e-paper photo frame. Implemented SPI communication and OTA firmware updates.",
+        "Built factory tools for operators to verify IEEE 802.11 certification test cases on production PCBs."
+      ]
+    },
+    {
+      "id": "research",
+      "company": "Industry–university research project",
+      "role": "",
+      "dates": "2013 – 2014",
+      "focus": "Embedded barcode scanners",
+      "bullets": [
+        "Released a Data Matrix decoding library in C for embedded scanners with Reed-Solomon error correction."
+      ]
+    },
+    {
+      "id": "grandsys",
+      "company": "Grandsys",
+      "role": "Software and Algorithm Engineer",
+      "dates": "Oct 2010 – Oct 2011",
+      "focus": "",
+      "bullets": [
+        "Customized call center staffing algorithms for Chunghwa Telecom and built a C#/.NET Windows client."
+      ]
+    }
+  ],
+  "award_url": "https://www.wnc.com.tw/en/news/675bed2533373/detail",
+  "emphasis": [
+    "at least two OEM products into mass production",
+    "Secure Boot",
+    "core BSP architecture",
+    "Verimatrix CAS certification",
+    "ECM and EMM APIs"
+  ]
+}
